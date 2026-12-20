@@ -1,0 +1,6 @@
+{
+  "name": "Nanoscale Lab Brief",
+  "description": "A university-level interactive case study on nanoparticle applications in medicine and industry, exploring performance, safety, manufacturing consistency, and lifecycle trade-offs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
